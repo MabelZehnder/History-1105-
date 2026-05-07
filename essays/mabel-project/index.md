@@ -1,6 +1,6 @@
 ---
-title: mabel project
-author: Your name
+title: Territory of New Mexico v Yee Shun - Rights of Chinese Immigrants in New Mexico
+author: Mabel Zehnder
 layout: scrollstory
 header-image: images/Raton_1882.jpg
 thumbnail: images/Raton_1882.jpg
@@ -20,44 +20,19 @@ The case of Territory of New Mexico v Yee Shun became newsworthy in Las Vegas, N
 
 A man named Jo Chinaman who worked in a local Chinese owned laundry witnessed the murder and was asked to testify against Yee Shun. He was one of six witnesses and was heavily questioned about his religion and how to know if he was able to swear under oath if he was not part of Christianity.  
 
-## Subheader 2
+![alt text](<images/Screenshot 2026-05-06 at 7.13.00 PM.png>)
+Quote from the court case explaining how they justified using Jo Chinaman as a witness even when he is not a follower of Christianity. Gildersleeve Charles H.; et al. Reports of Determined in the Supreme Court of the Territory of New Mexico. Chicago, Callaghan & Co.
 
-Here's why this event relates to Asian American and Pacific Islander (AAPI) history: Insert your text that explains how this specific event relates to to the history of the ethnic group AND AAPI history. 100-150 words 
+## How does this relate to AAPI History?
 
-{% capture Removal_Chinese_text %}
-The coding for this section positions this text in relation to the image. *The Las Vegas Gazette* expressed confidence that the town of Raton  succesfully would remove Chinese settlers without the Knights of Labor committing acts of violence.  
-{% endcapture %}
+The perception of Asian Americans in New Mexico wasn't a positive one. In a newspaper article from the Las Vegas Daily Gazette, written in 1882, gave the New Mexican view on Chinese immigrants. The paper explained how most immigrants coming to the United States were “unfortunate, dissatisfied or criminal Chinamen that they can persuade to leave their native country” and that once they were working under U.S companies they were “reduced to a condition similar to that of a former Russian serf”. (Las Vegas Daily Gazette,1882). The newspaper article wanted to dehumanize them by comparing them to common criminals or an unfree person.  
 
-{% include images/figure-wrap.html
-  image-path="images/Concerns_Raton.jpg"
-  image-position="left"
-  image-width="70%"
-  caption="Insert your caption for Image B here. [Source: Insert brief source here, e.g. Las Vegas Gazette] (Month day, year, page number. (website address URL if applicable))"
-  text=Removal_Chinese_text 
-%}
+Along with the negative ideas about the newcomers the paper also mentions that “for American laws they have the greatest contempt imaginable.” (Las Vegas Daily Gazette,1882). This newspaper was written for Las Vegas locals and was feeding them biased opinions on the immigrant community that could lead to more prejudice against the Asian American community. 
 
-## Subheader 3 
+## How does this case relate to New Mexico History? 
 
-Use this section to explain how this event relates to New Mexico history. What does this event tell us about New Mexico (or the specific city) in relation to other territories, states, or local communities? 
+Las Vegas New Mexico was a small city in New Mexico compared to cities like the state capitol and Albuquerque. Even with having a smaller population they had a larger Chinese immigrant community a “Chinatown” neighborhood lived in by railroad workers and business owners. These professions stretched through many NM towns such as Silver City, Raton, and Albuquerque.  
 
-{% include images/figure-wrap.html
-  image-path="images/Chinese_leave_Raton.jpg"
-  image-position="center"
-  image-width="70%"
-  caption="Insert your caption for Image C here. At least a few Chinese settlers left not only Raton but the state of New Mexico in response to pressure from the Knights of Labor. [Source: Las Vegas Gazette, December 13, 1882, 4.]"
-  text=Chinese_leave_Raton_text 
-%}
+## Conclusion 
 
-
-
-{% include typography/pullquote.html text="\"Racial violence against the Chinese relied on the power of surprise. The Chinese did not know when threats would turn to violence, what form the violence would take, or when it would end.\""%}
-
-[^youchoose3]:Beth Lew-Williams, *The Chinese Must Go: Violence, Exclusion, and the Making of the Alien in America* (Harvard University Press, 2018) 93.
-
-If you inserted a direct quote as a pull quote, you cite the source in the text following the pull quote:  The above quote by historian Beth Lew-Williams [^youchoose3] helps to explain why a couple of Chinese residents of Raton chose to leave immediately.  Highly publicized anti-Chinese violence that pushed out Chinese residents in Tacoma, Washington and Rock Springs, Wyoming earlier in the year undoubtedly contributed to regime of terror for Chinese throughout the western and southwestern United States. 
-
-## Concluding Subheader 4:
-
-Insert your text here.  Why is this event historically signficant?  What does it teach us? What further research questions does it raise? 
-
-**Further information:** You may highlight key sources that provide more information for readers. This is where you also may provide links to other websites that relate to the topic. Be sure to explain why these links might be of interest to the reader in relation to your topic. 
+After doing my project on the Yee Shun case it helped ne learn more about the small Asian American communities in the early stages of Chinese migration and how they were affected by prejudice. This event was historically significant as it pushed other states and territories to push past the swearing oaths under different religions in court preceding's. It also gave Chinese Americans a footing in gaining somewhat equal treatment the legal system. 
