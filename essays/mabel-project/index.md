@@ -1,10 +1,11 @@
 ---
-title: "Title of HIS 1105 project"
+title: mabel project
 author: Your name
 layout: scrollstory
 header-image: images/Raton_1882.jpg
 thumbnail: images/Raton_1882.jpg
-summary: One sentence summary of your project 
+summary: Rights of Chinese Immigrants in New Mexico
+
 ---
 
 # Territory of New Mexico v Yee Shun
