@@ -9,28 +9,15 @@ summary: One sentence summary of your project
 
 # Territory of New Mexico v Yee Shun
 
-Introduce the reader to the key events, issues, and actors (WHEN WHERE WHO WHAT) that inform your research project. Try to use accessible language that a high schooler would understand. STATE YOUR ARGUMENT ABOUT THIS EVENT/PERSON/ISSUE being significant for AAPI and New Mexico History. Remember that you will connect all the remaining web page content to this argument.  
-100-150 words
+A major case in New Mexico History is the case of Territory of New Mexico v Yee Shun. This case resulted in Non- Christian Chinse Immigrants gaining the right to testify in court. I chose this case as it came at a time where many Chinese immigrants were under immense scrutiny after being employed by major railway companies in New Mexico. Chinese Immigrants in late 1800’s Las Vegas NM were mostly employed by railroads or owned businesses such as restaurants and laundries. The results of the Territory of New Mexico v Yee Shun case helped other states adopt these new and inclusive laws. 
 
-## Subheader 1
+ 
 
-150-200 words:  Explain why this event was newsworthy, drawing upon specific language or descriptions in the primary sources as citing any secondary sources to support your interpretation about why this event was newsworthy at the time it took place.[^youchoose] 
+## Why is the case of Territory of New Mexico v Yee Shun Important?
 
-[^youchoose]:Author-first-name Author-last-name, *Title-in-italics* (Publisher:Year), page-number.
+The case of Territory of New Mexico v Yee Shun became newsworthy in Las Vegas, NM, because it first started with a murder. In October of 1882, Wong Yak Chung was murdered in the China Town District. Yee Shun was tried and convicted for this murder but claimed innocence the entire time. John Wunder mentions in his essay "Territory of New Mexico v. Yee Shun: A Turning Point in Chinese Legal Relationships in the Trans-Mississippi West." That only Colorado, Iowa, Nebraska, Nevada, Oregon, and Texas had protected the Chinese right to take an oath before a court. It is only after this case did other states follow and allow Chinese Immigrants to testify in court.  
 
-
-{% include images/figure-wrap.html
-  image-path="images/Raton_let_the_boycotters_kill_them.jpg"
-  image-position="right"
-  image-width="50%"
-  caption="The Silver City Enterprise editor questioned why some Raton residents would protect the Chinese.[Source: Sierra County Advocate](January 23, 1886, 2.)"
-%}
-
-{% include typography/pullquote.html text="\"It is a shame for the people of Raton to 'protect' the Chinese. They ought to stand aside and let the boycotters kill them...\""%}
-
-You may divide your text by inserting a pull from a primary or secondary source here that highlights why this event is newsworthy, as noted with the highlighted quote from the newspaper image. If you do not wish to break up your text with a direct quote you can delete the pull quote.[^youchoose2] 
-
-[^youchoose2]:Another-author-first-name Another-author-last-name, *Title-in-italics* (Publisher:Year), page-number.
+A man named Jo Chinaman who worked in a local Chinese owned laundry witnessed the murder and was asked to testify against Yee Shun. He was one of six witnesses and was heavily questioned about his religion and how to know if he was able to swear under oath if he was not part of Christianity.  
 
 ## Subheader 2
 
