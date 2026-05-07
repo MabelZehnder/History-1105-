@@ -7,7 +7,7 @@ thumbnail: images/Raton_1882.jpg
 summary: One sentence summary of your project 
 ---
 
-# Title of Project
+# Territory of New Mexico v Yee Shun
 
 Introduce the reader to the key events, issues, and actors (WHEN WHERE WHO WHAT) that inform your research project. Try to use accessible language that a high schooler would understand. STATE YOUR ARGUMENT ABOUT THIS EVENT/PERSON/ISSUE being significant for AAPI and New Mexico History. Remember that you will connect all the remaining web page content to this argument.  
 100-150 words
