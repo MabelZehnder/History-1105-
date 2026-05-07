@@ -8,9 +8,7 @@ summary:   From border cafe to game-day essential - the brief, contested history
 
 # Nachos: The Invented Tradition
 
-Every food has a story. Most have a thousand years of evolution. Nachos? Born in 1943 at a single moment of improvisation in a small café near the Texas-Mexico border. What makes this story fascinating is not how old nachos are, but how *young* they are—and yet how deeply they've embedded themselves in American culture.
-
-## The Origin Myth
+E
 
 {% capture nachos_origin_text %}
 The year was 1943. The location: the Victory Club (also called Nacho's Restaurant), in Piedras Negras, Mexico, just across the Río Grande from Eagle Pass, Texas. A group of military wives from the nearby base—hungry, adventurous, probably tired of official dining—wandered into the restaurant after it had technically closed for the evening.
